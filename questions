@@ -1,0 +1,52 @@
+NLP QUESTIONS THAT CAN BE ASKED ABT THE PRoJECT
+
+
+
+Great question! Here's everything you need to know to explain this project confidently to your professor.
+
+What you built and why
+You built an AI-powered legal contract analysis system. The idea is simple — most people sign contracts without fully understanding the risks. This system reads a contract, finds the dangerous or unfair clauses, scores how risky they are, and suggests better versions. It runs completely locally on your computer with no paid APIs.
+
+The Architecture — how it all fits together
+There are 5 stages that run one after another:
+Stage 1 — Document Loading
+PyPDF2 reads the PDF and extracts the raw text. Then the code cleans it — removing page numbers, extra spaces, and formatting artifacts — and splits it into paragraphs.
+Stage 2 — Clause Detection
+The local AI model (Mistral via Ollama) reads each paragraph and decides whether it contains a legal clause. It labels it — Payment Terms, Termination, Liability, etc. — and returns structured JSON.
+Stage 3 — RAG (Retrieval Augmented Generation)
+This is the most important technical part. You have a knowledge base file (fair_terms_knowledge_base.txt) containing what fair, balanced versions of every clause type should look like. The system converts that knowledge base into vector embeddings using sentence-transformers, stores them in FAISS, and when analysing a clause, retrieves the most relevant benchmark to compare against. This is called RAG — instead of the AI relying only on its training, it retrieves specific reference material first.
+Stage 4 — Risk Scoring
+The AI receives the original clause AND the retrieved benchmark side by side, then scores the clause from 1–10 based on how risky or one-sided it is compared to the fair standard.
+Stage 5 — Rewriting
+For the top 3 riskiest clauses, the AI rewrites them using balanced legal language that protects both parties.
+
+Why each library was chosen
+LangChain
+LangChain is a framework that makes it easy to chain together LLM calls, prompts, and retrieval steps. Without it you'd have to manually wire together every API call and memory step. It handles the RAG pipeline, prompt templates, and document splitting out of the box. It's the industry standard for building AI applications.
+Ollama + langchain-ollama
+Ollama lets you run large language models like Mistral entirely on your own computer. The reason you chose this over OpenAI is privacy, cost, and independence — no API key, no internet required, no money spent, and your contracts never leave your machine. langchain-ollama is simply the connector between LangChain and Ollama.
+PyPDF2
+This is the standard Python library for reading PDF files. It extracts the raw text from each page of a PDF contract. It's lightweight, well-maintained, and does exactly one job well. You chose it over alternatives like pdfplumber because it has no extra dependencies.
+FAISS (Facebook AI Similarity Search)
+FAISS is a library built by Meta/Facebook for storing and searching vector embeddings extremely fast. When you convert your legal benchmark knowledge base into embeddings, FAISS stores them and lets you instantly find the most relevant benchmark for any given clause. It runs entirely in memory on your CPU — no database server needed.
+sentence-transformers
+This library converts text into numerical vectors (embeddings) that capture the meaning of the text. Two sentences with similar meaning will have similar vectors even if they use different words. You used the all-MiniLM-L6-v2 model which is small, fast, and runs on CPU. This is what powers the semantic search in your RAG pipeline. You chose this over OpenAI embeddings because it's completely free and local.
+Streamlit
+Streamlit turns a Python script into a web application with almost no extra code. It handles the file upload button, the progress bar, the results table, and the download button. The reason developers choose Streamlit for AI projects is that you can build a working UI in hours instead of days. It's the most popular framework for AI demos and prototypes.
+Pydantic
+Pydantic validates data structures in Python. When the AI returns a risk score, Pydantic checks that it's actually an integer between 1 and 10, that the clause type is a valid string, etc. It prevents bad AI output from crashing the program. It's the standard for data validation in modern Python applications.
+
+The key technical concept — RAG explained simply
+If your professor asks about RAG specifically, here is how to explain it:
+A plain AI model only knows what it was trained on. If you ask it to review a contract, it uses general knowledge but has no specific reference point. RAG fixes this by giving the AI a reference document to consult before answering — like letting a student use their notes during an exam. In your system, the reference document is your legal benchmark knowledge base. For every clause, the system finds the most relevant benchmark using vector similarity search, then gives both the clause and the benchmark to the AI and says "compare these and score the risk." This makes the analysis grounded in specific standards rather than vague general knowledge.
+
+Why this project matters
+
+Real world problem — people sign unfair contracts every day without realising it
+Privacy first — sensitive legal documents never leave the user's computer
+Accessible — no legal background needed to use it
+Cost effective — completely free to run, unlike commercial legal review tools that charge hundreds of dollars per document
+
+
+One sentence summary for your professor
+"I built a local AI pipeline that uses RAG to compare contract clauses against a legal benchmark knowledge base, scores their risk using a locally running LLM, and generates safer rewrites — all without sending any data to external APIs."
