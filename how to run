@@ -1,0 +1,22 @@
+Super simple! Every time you want to use it again:
+Open VS Code and open your project folder
+Open 2 terminals (click the + button in the terminal panel)
+Terminal 1 — start Ollama:
+ollama serve
+Terminal 2 — start the app:
+.\venv\Scripts\activate
+streamlit run app.py
+That's it! Browser opens automatically at http://localhost:8501
+
+Quick reminder of what each thing does
+CommandWhat it doesollama serveStarts the AI brain.\venv\Scripts\activateTurns on your Python environmentstreamlit run app.pyStarts the website
+
+Even faster way
+You only need Terminal 1 if Ollama isn't already running. To check — look at the bottom right of your taskbar near the clock. If you see the Ollama icon there it's already running and you can skip Terminal 1 entirely and just run:
+.\venv\Scripts\activate
+streamlit run app.py
+
+
+
+
+gotta have ollama in PC
