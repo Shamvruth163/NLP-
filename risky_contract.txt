@@ -1,0 +1,55 @@
+FREELANCE SOFTWARE DEVELOPMENT AGREEMENT
+
+This Agreement is entered into on March 1, 2025, between DevMaster Ltd ("Service Provider") and the undersigned party ("Client").
+
+1. PAYMENT TERMS
+
+Client must pay all invoices within 5 days of receipt. If payment is not received within 5 days, a late penalty of 15% of the total invoice will be charged every week until paid. Service Provider may immediately terminate this Agreement and keep all money paid without delivering any work if any invoice is unpaid after 5 days. Client has no right to dispute any invoice after payment is made.
+
+2. INTELLECTUAL PROPERTY
+
+All code, designs, documentation, and deliverables created under this Agreement remain the sole property of the Service Provider at all times. Client receives only a limited licence to use the software while this Agreement is active and all payments are up to date. If Client is late on any payment, this licence is immediately revoked. Client may not claim ownership of any work product under any circumstances.
+
+3. TERMINATION
+
+Service Provider may terminate this Agreement immediately at any time without giving any reason or notice. Upon termination by Service Provider, Client must pay all remaining fees for the full contract period plus a 60% early termination penalty. Client may not terminate this Agreement for any reason before the project is fully complete as decided solely by the Service Provider.
+
+4. LIABILITY
+
+Service Provider accepts no liability whatsoever for any losses, damages, lost profits, lost data, or business interruption caused by the services or deliverables provided under this Agreement. Client accepts full and unlimited liability for all consequences of using the deliverables. Service Provider is not responsible for any bugs, errors, security vulnerabilities, or failures in the delivered software.
+
+5. CONFIDENTIALITY
+
+Client must keep all information about Service Provider's methods, tools, pricing, and processes strictly confidential forever. This obligation has no end date and survives the termination of this Agreement permanently. Service Provider has no confidentiality obligations to Client and may freely share or use any information provided by Client.
+
+6. INDEMNIFICATION
+
+Client shall indemnify and hold harmless Service Provider from any and all claims, lawsuits, damages, and legal fees arising from anything related to this Agreement including actions caused by Service Provider's own negligence. Client shall pay all of Service Provider's legal costs regardless of the outcome of any dispute. Service Provider has no indemnification obligations to Client under any circumstances.
+
+7. DISPUTE RESOLUTION
+
+All disputes under this Agreement must be resolved in the courts of the Cayman Islands only. Client agrees to travel to the Cayman Islands for all hearings at Client's own expense. Client must bring any legal claim within 14 days of the event or the claim is permanently barred. Client must pay all legal costs including Service Provider's attorney fees regardless of who wins the dispute.
+
+8. FORCE MAJEURE
+
+Service Provider may suspend all services indefinitely for any reason it considers a force majeure event including but not limited to bad weather, staff illness, equipment issues, or any other inconvenience. There is no time limit on the suspension. Client must continue paying all fees in full during any suspension period.
+
+9. WARRANTIES
+
+All services and deliverables are provided strictly as-is with absolutely no warranties of any kind. Service Provider makes no guarantee that the software will work, be free of defects, meet any specifications, or be fit for any purpose. Client accepts all deliverables in their current condition with no right to request fixes or changes after delivery.
+
+10. GOVERNING LAW
+
+This Agreement is governed by the laws of the Cayman Islands. Client waives all rights under the laws of their own country. No other jurisdiction applies.
+
+11. AGREEMENT CHANGES
+
+Service Provider may change any term of this Agreement at any time by sending an email to Client. Changes take effect immediately upon sending the email. Continued use of any deliverable means Client accepts all changes automatically.
+
+SIGNATURES
+
+Service Provider: DevMaster Ltd
+Signature: _______________________  Date: ___________
+
+Client:
+Signature: _______________________  Date: ___________
